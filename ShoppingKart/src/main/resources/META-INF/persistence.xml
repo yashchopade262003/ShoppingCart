@@ -5,24 +5,35 @@
 
     <persistence-unit name="ShoppingKartPU" transaction-type="RESOURCE_LOCAL">
 
-        <!-- Entities -->
         <class>com.shoppingkart.model.Customer</class>
         <class>com.shoppingkart.model.Employee</class>
         <class>com.shoppingkart.model.Product</class>
 
         <properties>
 
-            <!-- DB Config -->
-            <property name="jakarta.persistence.jdbc.driver" value="org.postgresql.Driver"/>
-            <property name="jakarta.persistence.jdbc.url" value="jdbc:postgresql://localhost:5432/shoppingkart"/>
-            <property name="jakarta.persistence.jdbc.user" value="postgres"/>
-            <property name="jakarta.persistence.jdbc.password" value="root"/>
+            <property name="jakarta.persistence.jdbc.driver"
+                      value="org.postgresql.Driver"/>
 
-            <!-- Hibernate Provider -->
-            <property name="hibernate.dialect" value="org.hibernate.dialect.PostgreSQLDialect"/>
-            <property name="hibernate.hbm2ddl.auto" value="update"/>
-            <property name="hibernate.show_sql" value="true"/>
-            <property name="hibernate.format_sql" value="true"/>
+            <property name="jakarta.persistence.jdbc.url"
+                      value="jdbc:postgresql://dpg-d8l75pkm0tmc738uvehg-a.oregon-postgres.render.com:5432/shoppingkart"/>
+
+            <property name="jakarta.persistence.jdbc.user"
+                      value="postgres1"/>
+
+            <property name="jakarta.persistence.jdbc.password"
+                      value="wyXrOIS8WvS8taNVDsHhvYd0cQmi9R6N"/>
+
+            <property name="hibernate.dialect"
+                      value="org.hibernate.dialect.PostgreSQLDialect"/>
+
+            <property name="hibernate.hbm2ddl.auto"
+                      value="update"/>
+
+            <property name="hibernate.show_sql"
+                      value="true"/>
+
+            <property name="hibernate.format_sql"
+                      value="true"/>
 
         </properties>
 
